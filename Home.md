@@ -14,6 +14,12 @@ And because it would be nice to have all the keys of a Spectrum emulator properl
 
 Note that my goal here is to play Star Raiders, not Quake. This is not a high-response-speed gamer keyboard. It is a replacement for a membrane keyboard on an early 80s microcomputer. And the tactile feedback is just as good as a ZX81.
 
+# Security
+
+YOU ARE ATTACHING AN INTERNET-ACCESIBLE DEVICE AS A KEYBOARD!
+
+UNPLUG IT WHEN NOT IN USE!
+
 # Requirements
 
 - A Raspberry Pi Zero W
