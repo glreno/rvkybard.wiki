@@ -6,15 +6,15 @@ Start the [Raspberry Pi Imager](https://www.raspberrypi.com/software/) and inser
 
 1. Choose Device: Raspberry Pi Zero
 2. Choose OS: Raspberry Pi OS (other), Raspberry Pi OS (Legacy, 32-bit) Lite
-3. Choose Storage: SDHC crd
+3. Choose Storage: SDHC card
 4. Next
 5. Would you like to apply OS customization settings? EDIT SETTINGS
-6. Edit settings - GENERAL
+6. Edit settings - GENERAL (see screenshot below)
    1. Set hostname: `rvkybard.local`
    2. Pick a username. This is the account you will use to log in to the pi to configure the software. (I'm using '`bob`' here. Do not use '`root`'.)
    3. Enter a password
    4. Configure wireless LAN
-7. Edit settings - SERVICES
+7. Edit settings - SERVICES (see screenshot below)
    1. Enable SSH
    3. Use password authentication, and enter a password.
 8. Save
@@ -24,6 +24,7 @@ Start the [Raspberry Pi Imager](https://www.raspberrypi.com/software/) and inser
     - Do not remove the SD card until the task is complete.
 
 ![Imager general settings snapshot](imx/pi_imager_general.png)
+![Imager services settings snapshot](imx/pi_imager_services.png)
 
 # Install the rvkybard software on the Raspberry Pi
 
