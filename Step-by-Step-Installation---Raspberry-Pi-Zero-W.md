@@ -23,6 +23,8 @@ Start the [Raspberry Pi Imager](https://www.raspberrypi.com/software/) and inser
 11. Tea break!
     - Do not remove the SD card until the task is complete.
 
+![Imager general settings snapshot](imx/pi_imager_general.png)
+
 # Install the rvkybard software on the Raspberry Pi
 
 1. Insert the SD card into the Pi.
