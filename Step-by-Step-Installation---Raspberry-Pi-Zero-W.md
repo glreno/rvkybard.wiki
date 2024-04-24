@@ -1,6 +1,6 @@
 These are the instructions on how to install the rvkybard software on a Raspberry Pi. There is a much shorter version for experts at [[Overall Installation Procedure]]
 
-### Flash a MicroSD card with Raspbian Lite 
+# Flash a MicroSD card with Raspbian Lite 
 
 Start the [Raspberry Pi Imager](https://www.raspberrypi.com/software/) and insert a blank MicroSD card.
 
@@ -23,7 +23,7 @@ Start the [Raspberry Pi Imager](https://www.raspberrypi.com/software/) and inser
 11. Tea break!
     - Do not remove the SD card until the task is complete.
 
-### Install the rvkybard software on the Raspberry Pi
+# Install the rvkybard software on the Raspberry Pi
 
 1. Insert the SD card into the Pi.
 2. Plug the Pi into your PC's USB port
@@ -51,7 +51,7 @@ Start the [Raspberry Pi Imager](https://www.raspberrypi.com/software/) and inser
 10. Tea break!
     - It takes about a minute for the Pi to boot, Tomcat to start, and the webapp to deploy.
 
-### Test
+# Test
 
 1. Open a window to type in
 2. On your phone or tablet, open the web browser and go to http://rvkybard.local:6502
@@ -59,12 +59,12 @@ Start the [Raspberry Pi Imager](https://www.raspberrypi.com/software/) and inser
 4. Pick a keyboard
 5. Type something, and verify the typing appears on the PC.
 
-### Clean shutdown
+# Clean shutdown
 
 Until there is a nice "shut down pi" on the settings menu, you need to ssh in to do a clean shutdown. It is _probably_ OK to just unplug the pi, since the rvkybard software doesn't write anything to the SD card. But Linux appreciates a clean shutdown.
 
 `sudo /sbin/shutdown -h now`
 
-### Finished!
+# Finished!
 
 You can now connect the Pi to any device that can use a USB keyboard.
