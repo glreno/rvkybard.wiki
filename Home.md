@@ -30,6 +30,10 @@ Note that my goal here is to play Star Raiders, not Quake. This is not a high-re
 
 [[How to use]]
 
+[[The Keyboard Collection]]
+
+[[Designing a new keyboard]]
+
 [[Troubleshooting]]
 
 # Requirements
