@@ -1,4 +1,4 @@
-This is an overview of the general installation procedure. You probably want [[Step by Step Installation]]
+This is an overview of the general installation procedure. You probably want [[Step by Step Installation - Raspberry Pi Zero W]]
 
 1. Flash an SD card with Raspberry Pi OS Lite
     - Set up wifi during setup
