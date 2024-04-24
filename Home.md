@@ -16,9 +16,21 @@ Note that my goal here is to play Star Raiders, not Quake. This is not a high-re
 
 # Security
 
-YOU ARE ATTACHING AN INTERNET-ACCESIBLE DEVICE AS A KEYBOARD!
+**YOU ARE ATTACHING AN INTERNET-ACCESIBLE DEVICE AS A KEYBOARD!**
 
-UNPLUG IT WHEN NOT IN USE!
+**UNPLUG IT WHEN NOT IN USE!**
+
+[[Security Details]]
+
+# How to
+
+[[Overall Installation Procedure]]
+
+[[Step by Step Installation - Raspberry Pi Zero W]]
+
+[[How to use]]
+
+[[Troubleshooting]]
 
 # Requirements
 
