@@ -1,6 +1,6 @@
 Welcome to the rvkybard wiki!
 
-![400ish keyboard on tablet with THE400MINI](imx/rvkybard_setup.0.06.jpg)
+![Image: 400ish keyboard on tablet with THE400MINI](imx/rvkybard_setup.0.06.jpg)
 
 # What is it?
 
@@ -37,6 +37,12 @@ Note that my goal here is to play Star Raiders, not Quake. This is not a high-re
 [[Designing a new keyboard]]
 
 [[Troubleshooting]]
+
+# Included keyboards
+
+[[400ish]]
+
+[[Raiders Copilot]
 
 # Requirements
 
