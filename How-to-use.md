@@ -17,3 +17,5 @@ Each keyboard layout will have variants for different emulators or hardware. Thi
 In addition to showing a menu, the menu key has two other purposes:
 * The menu key will be highlighted if your phone loses contact with the Pi
 * Pressing the menu key forces the Pi to send 'all keys up'. In case of stuck keys, press the menu key.
+
+![snapshot of popup menu](imx/popupmenu.0.06.png)

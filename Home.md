@@ -1,5 +1,7 @@
 Welcome to the rvkybard wiki!
 
+![400ish keyboard on tablet with THE400MINI](imx/rvkybard_setup.0.06.jpg)
+
 # What is it?
 
 A Raspberry Pi based server that lets you use your phone as a
