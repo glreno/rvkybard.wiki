@@ -1,5 +1,3 @@
-Included keyboards
-
 # 400ish
 ![snapshot 400ish keyboard](imx/400ish.0.06.png)
 
