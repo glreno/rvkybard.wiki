@@ -38,12 +38,6 @@ Note that my goal here is to play Star Raiders, not Quake. This is not a high-re
 
 [[Troubleshooting]]
 
-# Included keyboards
-
-[[400ish]]
-
-[[Raiders Copilot]
-
 # Requirements
 
 - A Raspberry Pi Zero W
