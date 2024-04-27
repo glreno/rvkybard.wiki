@@ -18,7 +18,7 @@ This keyboard is my original motivation for this project. It always bothered me 
 
 # Raiders Copilot
 
-![snapshot Raiders Copilot keyboard](imx/raiders.0.06.png)
+![snapshot Raiders Copilot keyboard](imx/raiders.0.07.png)
 
 This keyboard contains all of the keys required to play Star Raiders. There are a few extras to handle most other games.
 
