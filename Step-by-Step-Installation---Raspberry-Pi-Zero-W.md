@@ -41,9 +41,9 @@ Start the [Raspberry Pi Imager](https://www.raspberrypi.com/software/) and inser
     - `sudo apt upgrade`
 5. Tea break!
 6. Download the deb file to the Pi:
-    - `wget https://github.com/glreno/rvkybard/releases/download/Release_0.06/rvkybard-usb-pizero-0.06.deb`
+    - `wget https://github.com/glreno/rvkybard/releases/download/Release_0.08/rvkybard-usb-pizero-0.08.deb`
 7. Install the deb file
-    - `sudo apt install ./rvkybard-usb-pizero-0.06.deb`
+    - `sudo apt install ./rvkybard-usb-pizero-0.08.deb`
         - (the ./ is important, it says to read the file instead of searching the servers!)
         - Say Y to install rvkybard and all dependencies
 8. Tea break!
