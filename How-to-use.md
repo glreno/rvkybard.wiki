@@ -2,7 +2,7 @@
 
 Use a standard USB A-MicroB data cable.
 
-There are two USB ports on the Raspberry Pi Zero, "**USB**" and "**PWR IN**". You must use the "**USB**" port for this application. Both ports can provide power to the Pi, but only the "USB" port handle USB data.
+There are two USB ports on the Raspberry Pi Zero, "**USB**" and "**PWR IN**". You must use the "**USB**" port for this application. Both ports can provide power to the Pi, but only the "USB" port handles USB data.
 
 Plug the other end of the cable to any USB-A port on the device you want to control.
 
