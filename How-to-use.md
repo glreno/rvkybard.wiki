@@ -12,6 +12,19 @@ Depending on hardware, the Pi may boot before you turn the device on. This is fi
 
 Each keyboard layout will have variants for different emulators or hardware. This is necessary because different emulators internally remap keys differently. (e.g., the Atari 'start' button can be mapped to F1, F2, or F7)  Be sure to pick the correct variant.
 
+# Settings
+
+Below the keyboard list is a button to access the Settings page.
+
+## Key click sensitivity
+
+rrvkb is designed to work with a phone or tablet, and so by default the keys read the touchscreen. This does not work well on a desktop browser. Change the setting to "Mouse" to use the mouse.
+
+## Security
+
+See [[Security Details]]
+
+
 # The Menu Key
 
 In addition to showing a menu, the menu key has two other purposes:
