@@ -27,11 +27,16 @@ It is much the same as the 400ish keyboard, but includes all the graphics charac
 
 This keyboard contains all of the keys required to play Star Raiders. There are a few extras to handle most other games.
 
-There is a space bar because that is 'pause' for most games. In Star Raiders, the "P" key is pause. Note: to UNpause, move the joystick.
+There is a space bar because that is 'pause' for most games. In Star Raiders, the "P" key is pause.
+
+**Note:** to UNpause, move the joystick.
 
 # Raiders2 Copilot
 ![snapshot Raiders2 Copilot keyboard](imx/atari.raiders2.1.00.png)
 
 This keyboard contains all of the keys required to play Star Raiders 2.
 
-There is a space bar because that is 'pause' for most games. In Star Raiders, the "P" key is pause. Note: to UNpause, move the joystick.
+# Art Deco Tenkeyless keyboard
+![snapshot Artdeco keyboard](imx/artdeco.tenkeyless.1.00.png)
+
+This is a standard PC keyboard, with round keys.
