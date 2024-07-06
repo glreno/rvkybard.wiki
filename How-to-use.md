@@ -15,7 +15,13 @@ Each keyboard layout will have variants for different emulators or hardware. Thi
 # The Menu Key
 
 In addition to showing a menu, the menu key has two other purposes:
-* The menu key will be highlighted if your phone loses contact with the Pi
+* The menu key will be highlighted if your phone loses contact with the Pi or the Pi loses contact with the computer.
 * Pressing the menu key forces the Pi to send 'all keys up'. In case of stuck keys, press the menu key.
 
 ![snapshot of popup menu](imx/popupmenu.0.06.png)
+
+* The menu shows the status of the connection between the your phone, the Pi, and the computer.
+* The menu shows the status of CAPS LOCK, NUM LOCK, and SCROLL LOCK.
+* The **Main Menu** button takes you back to the keyboard selection screen
+* The **Logout** button takes you back to the login screen
+* The **Close** button returns you to the keyboard

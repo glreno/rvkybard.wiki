@@ -17,6 +17,7 @@ This can be changed on the Settings page. Select "Multiple Login Mode" to allow 
 The PIN can be changed on the Settings page.
 
 To reset the PIN to the default 6502:
-> `sudo rm /var/lib/rrvkb/pin ; sudo service restart tomcat8.service`
+> `sudo rm /var/lib/rrvkb/pin`
+> `sudo service restart tomcat8.service`
 
 The file will be recreated when the service restarts.

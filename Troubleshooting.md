@@ -42,28 +42,21 @@ There are several ways to find the IP address:
     * `hostname -I`
     * `ip a`
     * `/sbin/ifconfig`
-3. Check your router's admin pages. There is probably an IP list in there someplace. (This one is in the "if you don't already know how, I can't help you" category.)
+3. Connect the pi to a monitor and keyboard, log in, and ask.
+4. Check your router's admin pages. There is probably an IP list in there someplace. (This one is in the "if you don't already know how, I can't help you" category.)
 
 # Logging
 
-For further debugging, ssh in to the pi and check /var/log/tomcat8/catalina.out
+For further debugging, ssh in to the pi and check /var/log/tomcat8/catalina.out and /var/log/tomcat8/rrvkb.log
 
-There's not likely to be a whole lot there, logging is very restricted by default.
-To enable debug logging, edit the file `/etc/tomcat8/logging.properties`
-and change these line (31 and 46):
+These logs will log startup, shutdown, and some authentication messages.
 
-> `2localhost.org.apache.juli.AsyncFileHandler.level = WARN`
+There's not likely to be a whole lot there, logging is very restricted by default -- tomcat wants
+to log all webservice calls, and for this application, that would be a keylogger.
 
-> `org.apache.catalina.core.ContainerBase.[Catalina].[localhost].level = WARN`
-
-to
-
-> `2localhost.org.apache.juli.AsyncFileHandler.level = DEBUG`
-
-> `org.apache.catalina.core.ContainerBase.[Catalina].[localhost].level = FINE`
+* To adjust tomcat logging, edit the file `/etc/tomcat8/logging.properties`
+* To adjust rrvkb logging, edit the file `/var/lib/tomcat8/webapps/ROOT/WEB-INF/classes/log4j2.xml`
 
 and restart tomcat:
 
 > `systemctl restart tomcat8.service`
-
-There will be additional logging in /var/log/tomcat8/localhost.YYYY-MM-DD-log

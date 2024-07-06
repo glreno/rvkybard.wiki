@@ -1,5 +1,15 @@
 These are the instructions on how to install the rrvkb software on a Raspberry Pi. There is a much shorter version for experts at [[Overall Installation Procedure]]
 
+# Requirements
+
+- A Raspberry Pi Zero W
+    - It must have Wifi, so a plain Zero with a USB Wifi adapter would probably work
+    - It must work as a USB OTG gadget, so it must be a Zero
+- A blank MicroSD card
+    - 4GB is more than enough
+- A computer that can flash the SD card
+- A USB cable
+
 # Flash a MicroSD card with Raspbian Lite 
 
 Start the [Raspberry Pi Imager](https://www.raspberrypi.com/software/) and insert a blank MicroSD card.
@@ -16,7 +26,7 @@ Start the [Raspberry Pi Imager](https://www.raspberrypi.com/software/) and inser
    4. Configure wireless LAN
 7. Edit settings - SERVICES (see screenshot below)
    1. Enable SSH
-   3. Use password authentication, and enter a password.
+   3. Use password authentication
 8. Save
 9. Would you like to apply OS customization settings? YES
 10. All existing data on 'SDHC Card' will be erased. Are you sure you want to continue? YES
@@ -59,8 +69,10 @@ Start the [Raspberry Pi Imager](https://www.raspberrypi.com/software/) and inser
 1. Open a window to type in
 2. On your phone or tablet, open the web browser and go to http://rrvkb.local:6502
 3. Default PIN is 6502
-4. Pick a keyboard
-5. Type something, and verify the typing appears on the PC.
+4. The initial login may take a while
+5. Pick a keyboard
+6. The initial load of a keyboard will take a minute or so, while the server compiles the jsps
+7. Type something, and verify the typing appears on the PC.
 
 # Clean shutdown
 

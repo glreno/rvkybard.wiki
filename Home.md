@@ -1,4 +1,6 @@
-rrvkb: Remote Retro Virtual Keyboard
+![Image: rrvkb logo](imx/rrvkb_logo.png)
+
+# rrvkb: Remote Retro Virtual Keyboard
 
 ![Image: 400ish keyboard on tablet with THE400MINI](imx/rvkybard_setup.0.06.jpg)
 
@@ -38,13 +40,4 @@ Note that my goal here is to play Star Raiders, not Quake. This is not a high-re
 
 [[Troubleshooting]]
 
-# Requirements
-
-- A Raspberry Pi Zero W
-    - It must have Wifi, so a plain Zero with a USB Wifi adapter would probably work
-    - It must work as a USB OTG gadget, so it must be a Zero
-- A blank MicroSD card
-    - 4GB is more than enough
-- A computer that can flash the SD card
-- A USB cable
 
