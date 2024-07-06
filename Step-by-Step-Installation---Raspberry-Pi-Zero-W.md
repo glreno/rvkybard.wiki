@@ -41,7 +41,7 @@ Start the [Raspberry Pi Imager](https://www.raspberrypi.com/software/) and inser
     - `sudo apt upgrade`
 5. Tea break!
 6. Download the deb file to the Pi:
-    - `wget https://github.com/glreno/rvkybard/releases/download/Release_0.08/rrvkb-usb-pizero-1.00.deb`
+    - `wget https://github.com/glreno/rvkybard/releases/download/Release_1.00/rrvkb-usb-pizero-1.00.deb`
 7. Install the deb file
     - `sudo apt install ./rrvkb-usb-pizero-1.00.deb`
         - (the ./ is important, it says to read the file instead of searching the servers!)
