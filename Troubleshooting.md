@@ -24,9 +24,9 @@ The Pi takes a couple minutes to boot, and then start the server. So try again i
 
 # Network trouble
 
-My iPhone can connect to http://rvkybard.local:6502 with no difficulty, but my Samsung tablet cannot. I get this error message:
+My iPhone can connect to http://rrvkb.local:6502 with no difficulty, but my Samsung tablet cannot. I get this error message:
 
-> `This site can't be reached. rvkybard's DNS address could not be found.`
+> `This site can't be reached. rrvkb's DNS address could not be found.`
 
 In this case, I have to use the IP address to connect to the pi: http://192.168.1.27:6502
 
@@ -35,9 +35,9 @@ The '192.168.1.27' is my IP address, yours will be different.
 There are several ways to find the IP address:
 
 1. Ping from any machine on the network:
-    * `ping rvkybard.local`
+    * `ping rrvkb.local`
     * If that gives you a ridiculous IPv6 address, use the -4 flag
-    * `ping -4 rvkybard.local`
+    * `ping -4 rrvkb.local`
 2. ssh to the pi itself and ask. The usual commands for finding the address are:
     * `hostname -I`
     * `ip a`

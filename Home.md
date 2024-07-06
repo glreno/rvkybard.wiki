@@ -1,4 +1,4 @@
-rvkybard: Remote Retro Virtual Keyboard
+rrvkb: Remote Retro Virtual Keyboard
 
 ![Image: 400ish keyboard on tablet with THE400MINI](imx/rvkybard_setup.0.06.jpg)
 
