@@ -24,6 +24,11 @@ This is a custom keyboard based on the membrane keyboard of the Atari 400.
 It is much the same as the 400ish keyboard, but includes all the graphics characters on the keys.
 [Full size image](imx/atari.atascii.full.1.00.png)
 
+## Defender Copilot
+![snapshot Defender Copilot keyboard](imx/atari.defender.1.02.png)
+
+This keyboard contains all of the keys required to play Defender. "Hyperspace" is mapped to "H", and "Smart Bomb" is mapped to the space bar.
+
 ## Raiders Copilot
 ![snapshot Raiders Copilot keyboard](imx/atari.raiders.1.00.png)
 
